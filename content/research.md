@@ -251,8 +251,7 @@ Mutually Unbiased Bases (MUBs) have varied applications in quantum information. 
   <summary class="rk-pill">Abstract</summary>
   <div class="rk-abstract">Let $\pi_V \propto e^{-V}$ on $\mathbb{R}^d$ with $I \preceq \nabla^2 V \preceq 2I$, where $V$ is accessible only through queries of $(V(x), \nabla V(x))$. Zhou and Suzuki proved that sampling $\pi_V$ to total-variation accuracy $\frac{1}{10}$ requires $\exp(\Omega((\log d)^{1/3}))$ queries, and it has remained open whether $\exp(O((\log d)^{1/3}))$ queries suffice. We show that they do not: every randomized algorithm, Markov chain Monte Carlo included, needs $\exp(\Omega((\log d)^{1/3}(\log\log d)^{2/3}))$ queries in expectation, whether started at the minimizer or from one draw of a 3-warm law.</div>
 </details>
-<a class="rk-pill rk-external" href="/drafts/Roy_logconcave_sampling_lower_bound_draft.pdf" target="_blank" rel="noopener noreferrer">Draft</a>
-<a class="rk-pill rk-external" href="/drafts/open_problem_MCMC_gradient_evaluations.pdf" target="_blank" rel="noopener noreferrer">Open Problem</a>
+<a class="rk-pill rk-request" href="mailto:sroy_123@tamu.edu?subject=Draft%20request%3A%20log-concave%20sampling%20lower%20bound">Draft available on request</a>
 </div>
 </div>
 </article>

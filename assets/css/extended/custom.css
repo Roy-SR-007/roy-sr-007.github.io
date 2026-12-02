@@ -4094,4 +4094,16 @@ body.dark .rk-topic--mc {
 .post-content .rk-draft-note p + p { margin-top: .45rem !important; }
 .post-content .rk-draft-note p + p::before { content: none !important; display: none !important; }
 .rk-draft-note strong { color: var(--nk-accent); }
+.post-content a.rk-pill.rk-request {
+  box-shadow: none !important;
+  border: 1px dashed color-mix(in srgb, var(--nk-accent) 45%, transparent) !important;
+  color: var(--nk-accent) !important;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+.post-content a.rk-pill.rk-request:hover {
+  background: color-mix(in srgb, var(--nk-accent) 8%, transparent) !important;
+  border-style: solid !important;
+}
+body.dark .post-content a.rk-pill.rk-request { color: #ddd8d8 !important; border-color: color-mix(in srgb, #ddd8d8 40%, transparent) !important; }
 body.dark .rk-draft-note strong { color: #ddd8d8; }
