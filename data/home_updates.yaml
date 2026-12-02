@@ -1,0 +1,62 @@
+# Recent updates shown on the homepage (newest first).
+# Each entry: project, venue, tagline, then optional summary and/or abstract (abstract adds a toggle), links (label + url).
+# placeholder: true -> shown only in your local preview (hugo server), never on the live site.
+
+- project: "Microsoft"
+  venue: "Redmond, WA"
+  tagline: "I will join Microsoft as a Data Science Intern in summer\u00A02027"
+  links: []
+
+- project: "TAVIE-SSG"
+  venue: "Forthcoming in JASA (Theory & Methods)"
+  tagline: "Tangent approximation based variational inference for strongly super-Gaussian likelihoods"
+  abstract: >-
+    Variational inference, as an alternative to Markov chain Monte Carlo sampling, has played a
+    transformative role in enabling scalable computation for complex Bayesian models. Nevertheless,
+    existing approaches often depend on either rigid model-specific formulations or stochastic
+    black-box optimization routines. Tangent approximation is a principled class of structured
+    variational methods that exploits the geometry of the underlying probability model. However, its
+    utility has largely been confined to logistic regression and related modeling regimes. In this
+    article, we propose a novel variational framework based on tangent transformation for a broad
+    class of probability models characterized by strongly super-Gaussian likelihoods. Our method
+    leverages convex duality to construct tangent minorants of the log-likelihood, thereby inducing
+    conjugacy with Gaussian priors over model parameters in an otherwise intractable setup. Under
+    mild assumptions on the data-generating mechanism, we establish algorithmic convergence
+    guarantees, a contribution that stands in contrast to the limited theoretical assurances
+    typically available for black-box variational methods. Additionally, we derive near-parametric
+    variational risk bounds. Superior performance of our proposed methodology is illustrated on
+    simulated and real-data scenarios that challenge state-of-the-art variational algorithms in terms
+    of scalability and their ability to consistently capture complex underlying data structure.
+  links:
+    - label: "Journal"
+      url: "https://doi.org/10.1080/01621459.2026.2749698"
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2504.05431"
+    - label: "Slides"
+      url: "/slides/TAVIE-SSG_JSM2026_slides.pdf"
+
+- project: "VaSST"
+  venue: "UAI 2026"
+  tagline: "Scalable probabilistic symbolic regression via variational inference with soft symbolic trees"
+  abstract: >-
+    Symbolic regression (SR) has gained recent traction in AI-driven scientific discovery for
+    learning closed-form physical laws. Yet existing methods are dominated by heuristic search or
+    data-intensive approaches that often assume low-noise regimes and lack principled uncertainty
+    quantification, while fully probabilistic SR formulations remain scarce. We introduce a scalable
+    probabilistic framework for SR, VaSST, based on variational inference. VaSST uses soft symbolic
+    trees, a continuous relaxation of symbolic expression trees in which discrete operator and
+    feature assignments are replaced by probability distributions over allowable components. This
+    transforms combinatorial symbolic search through an astronomically large expression space into
+    efficient gradient-based optimization while preserving a coherent probabilistic interpretation.
+    The learned soft representations induce posterior distributions over symbolic structures,
+    enabling uncertainty quantification across plausible symbolic forms through posterior-aware
+    symbolic model selection. On simulated experiments and the Feynman Symbolic Regression Database,
+    VaSST achieves strong structural recovery and predictive accuracy compared to state-of-the-art
+    competing SR methods.
+  links:
+    - label: "PMLR"
+      url: "https://proceedings.mlr.press/v337/roy26a.html"
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2602.23561"
+    - label: "Poster"
+      url: "/slides/VaSST_UAI2026_poster.pdf"

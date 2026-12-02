@@ -2,3 +2,6 @@
 public/
 resources/
 .hugo_build.lock
+
+# macOS Finder files
+.DS_Store

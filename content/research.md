@@ -25,6 +25,11 @@ slug: "research"
     <div class="rk-htl-dot"></div>
     <div class="rk-htl-lbl">2022</div>
   </button>
+  <div class="rk-htl-conn"></div>
+  <button class="rk-htl-node" data-year="drafts">
+    <div class="rk-htl-dot"></div>
+    <div class="rk-htl-lbl">Drafts</div>
+  </button>
 </div>
 
 <section class="rk-tl">
@@ -221,6 +226,38 @@ Mutually Unbiased Bases (MUBs) have varied applications in quantum information. 
 </div>
 </div>
 
+<!-- Drafts -->
+<div class="rk-group" data-year="drafts">
+
+<div class="rk-year">Drafts</div>
+
+<div class="rk-items">
+
+<article class="rk-item">
+<div class="rk-left"><span class="rk-tag">Draft</span></div>
+<div class="rk-body">
+<h3 class="rk-title">Well-Conditioned Log-Concave Sampling Requires $\exp\big(\Omega\big((\log d)^{1/3}(\log\log d)^{2/3}\big)\big)$ Gradient Queries</h3>
+<div class="rk-meta">
+<strong>Somjit Roy</strong>
+<span class="rk-status"><em>Working draft, open to discussion</em></span>
+</div>
+<div class="rk-topics"><span class="rk-topic rk-topic--mc">MCMC</span></div>
+<div class="rk-draft-note">
+<p>Written in response to the open problem challenge <em>How many gradient evaluations does MCMC need?</em>, posed at the Department of Statistics, Texas A&amp;M University. The challenge asks whether a Markov chain can sample well-conditioned log-concave targets, $I \preceq \nabla^2 V \preceq 2I$, using only $\exp\{O((\log d)^{1/3})\}$ gradient queries. This draft answers in the negative.</p>
+<p><strong>Rough working draft.</strong> It is a preliminary research note that has not been peer reviewed, and it is open to discussion; comments are welcome at <a href="mailto:sroy_123@tamu.edu">sroy_123@tamu.edu</a>. Any use of its results or techniques should be acknowledged by citing&nbsp;it.</p>
+</div>
+<div class="rk-pills">
+<details class="rk-details">
+  <summary class="rk-pill">Abstract</summary>
+  <div class="rk-abstract">Let $\pi_V \propto e^{-V}$ on $\mathbb{R}^d$ with $I \preceq \nabla^2 V \preceq 2I$, where $V$ is accessible only through queries of $(V(x), \nabla V(x))$. Zhou and Suzuki proved that sampling $\pi_V$ to total-variation accuracy $\frac{1}{10}$ requires $\exp(\Omega((\log d)^{1/3}))$ queries, and it has remained open whether $\exp(O((\log d)^{1/3}))$ queries suffice. We show that they do not: every randomized algorithm, Markov chain Monte Carlo included, needs $\exp(\Omega((\log d)^{1/3}(\log\log d)^{2/3}))$ queries in expectation, whether started at the minimizer or from one draw of a 3-warm law.</div>
+</details>
+<a class="rk-pill rk-external" href="/drafts/Roy_logconcave_sampling_lower_bound_draft.pdf" target="_blank" rel="noopener noreferrer">Draft</a>
+<a class="rk-pill rk-external" href="/drafts/open_problem_MCMC_gradient_evaluations.pdf" target="_blank" rel="noopener noreferrer">Open Problem</a>
+</div>
+</div>
+</article>
+</div>
+</div>
 
 </section>
 

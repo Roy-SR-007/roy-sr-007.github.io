@@ -1,0 +1,54 @@
+{{- /* Recent updates on the homepage. Entries live in data/home_updates.yaml.
+       Entries with placeholder: true render only under `hugo server`. */ -}}
+{{- $items := slice }}
+{{- range site.Data.home_updates }}
+  {{- if or (not .placeholder) hugo.IsServer }}{{ $items = $items | append . }}{{ end }}
+{{- end }}
+{{- with $items }}
+<section class="nk-upd" aria-labelledby="nk-upd-title">
+  <div class="nk-upd-head">
+    <h2 id="nk-upd-title" class="nk-upd-title">Recent updates</h2>
+    <a class="nk-upd-all" href="{{ "news/" | relURL }}">See all news</a>
+  </div>
+  <ol class="nk-upd-list">
+    {{- range . }}
+    <li class="nk-upd-item{{ if .placeholder }} nk-upd-item--placeholder{{ end }}">
+      <div class="nk-upd-meta">
+        <span class="nk-upd-project">{{ .project }}</span>
+        <span class="nk-upd-venue">{{ .venue }}</span>
+      </div>
+      <div class="nk-upd-body">
+        <p class="nk-upd-tagline">{{ .tagline }}</p>
+        {{- with .summary }}
+        <p class="nk-upd-summary">{{ . }}</p>
+        {{- end }}
+        {{- $absID := printf "nk-abs-%s" (.project | urlize) }}
+        {{- if or .links .abstract }}
+        <p class="nk-upd-links">
+          {{- if .abstract }}
+          <button type="button" class="nk-upd-abs-btn" aria-expanded="false" aria-controls="{{ $absID }}">Abstract</button>
+          {{- end }}
+          {{- range .links }}
+          <a href="{{ .url }}"{{ if or (hasPrefix .url "http") (strings.HasSuffix .url ".pdf") }} target="_blank" rel="noopener"{{ end }}>{{ .label }}</a>
+          {{- end }}
+        </p>
+        {{- end }}
+        {{- with .abstract }}
+        <div class="nk-upd-abs" id="{{ $absID }}" hidden>{{ . }}</div>
+        {{- end }}
+      </div>
+    </li>
+    {{- end }}
+  </ol>
+</section>
+<script>
+document.querySelectorAll('.nk-upd-abs-btn').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var panel = document.getElementById(b.getAttribute('aria-controls'));
+    var open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', String(!open));
+    if (panel) panel.hidden = open;
+  });
+});
+</script>
+{{- end }}

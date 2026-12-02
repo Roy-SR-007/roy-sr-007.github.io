@@ -17,6 +17,13 @@ slug: "news"
 
 <ul class="ns-list">
 
+<li data-type="internship">
+<span class="ns-month">05/27</span>
+<span class="ns-body">
+<span class="ns-badge">New</span>I will be joining <a href="https://www.microsoft.com" target="_blank" rel="noopener">Microsoft</a> in Redmond, Washington, as a <em>Data Science Intern</em> in summer 2027.
+</span>
+</li>
+
 <li data-type="talk">
 <span class="ns-month">03/27</span>
 <span class="ns-body">
