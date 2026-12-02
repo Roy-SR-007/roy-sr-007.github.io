@@ -243,8 +243,8 @@ Mutually Unbiased Bases (MUBs) have varied applications in quantum information. 
 </div>
 <div class="rk-topics"><span class="rk-topic rk-topic--mc">MCMC</span></div>
 <div class="rk-draft-note">
-<p>Written in response to the open problem challenge <em>How many gradient evaluations does MCMC need?</em>, posed at the Department of Statistics, Texas A&amp;M University. The challenge asks whether a Markov chain can sample well-conditioned log-concave targets, $I \preceq \nabla^2 V \preceq 2I$, using only $\exp\{O((\log d)^{1/3})\}$ gradient queries. This draft answers in the negative.</p>
-<p><strong>Rough working draft.</strong> It is a preliminary research note that has not been peer reviewed, and it is open to discussion; comments are welcome at <a href="mailto:sroy_123@tamu.edu">sroy_123@tamu.edu</a>.</p>
+<p>In response to the open problem challenge <em>How many gradient evaluations does MCMC need?</em>, posed at the Department of Statistics, Texas A&amp;M University. The challenge asks whether a Markov chain can sample well-conditioned log-concave targets, $I \preceq \nabla^2 V \preceq 2I$, using only $\exp\{O((\log d)^{1/3})\}$ gradient queries. This draft answers in the negative.</p>
+<p><strong>Rough working draft.</strong> The draft is a preliminary research note that has not been peer reviewed, and is open to discussion.</p>
 </div>
 <div class="rk-pills">
 <details class="rk-details">
